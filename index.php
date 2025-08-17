@@ -75,7 +75,6 @@ include './include/close.php';
 </div>
 
 
-
 <!-- Button trigger modal -->
  <div class="d-grid gap-2 col-4 mx-auto my-5">
 <button id="winner" type="button" class="btn btn-primary">
@@ -101,14 +100,6 @@ include './include/close.php';
     </div>
   </div>
 </div>
-
-
-
-
-
-
-
-
 
 <script src="./js/bootstrap.min.js"></script>
 <script src="./js/script.js"></script>
