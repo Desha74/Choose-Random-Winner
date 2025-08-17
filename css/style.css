@@ -1,0 +1,24 @@
+#demo {
+    color: rgb(162, 241, 4);
+    padding: 7px;
+    border-radius: 5px;
+}
+
+#cards {
+    display: none;
+}
+
+.list-group-item {
+    background: transparent;
+}
+
+#boss {
+    height: 10%;
+    width: 50%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.body {
+    padding-top: 5px;
+}
